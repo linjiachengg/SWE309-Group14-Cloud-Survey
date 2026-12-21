@@ -1,0 +1,19 @@
+{
+  "name": "company-a-feedback",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "react": "19.3.1", "react-dom": "19.3.1", "lucide-react": "1.94.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1", "@axe-core/playwright": "^4.11.0",
+    "@types/react": "^19", "@types/react-dom": "^19", "@types/node": "^24",
+    "@vitejs/plugin-react": "6.3.1", "typescript": "6.0.3", "vite": "8.4.4"
+  }
+}

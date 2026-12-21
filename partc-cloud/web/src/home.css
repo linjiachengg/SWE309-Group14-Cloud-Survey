@@ -1,0 +1,144 @@
+.intro-actions {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 4vw - 21px, 36px);
+}
+.overview-link, .overview-top button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  background: none;
+  border: none;
+  padding: 0;
+  color: #d0d6e7;
+  transition: color .18s ease;
+}
+.overview-link {
+  gap: 8px;
+  font-size: clamp(16px, 1.32vw, 19px);
+  font-weight: 550;
+  letter-spacing: -.025em;
+  white-space: nowrap;
+}
+.overview-link svg { color: var(--accent); transition: transform .2s ease }
+.overview-link:is(:hover, :focus-visible) { color: white }
+.overview-link:is(:hover, :focus-visible) svg { transform: translate(2px, -2px) }
+
+.landing footer { padding-bottom: 0 }
+.technology-bar {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.technology-bar li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(14px, 1.3vw, 22px);
+}
+.technology-bar li + li { border-left: 1px solid var(--line) }
+.technology-bar svg {
+  width: clamp(28px, 2.4vw, 36px);
+  height: auto;
+  stroke-width: 1.55;
+  color: var(--accent);
+}
+.technology-bar span, .overview-top, .overview-content h3 {
+  font-size: clamp(11px, .92vw, 14px);
+  font-weight: 600;
+  letter-spacing: .115em;
+  text-transform: uppercase;
+}
+.technology-bar span { display: block }
+.technology-bar strong {
+  display: block;
+  margin-top: 4px;
+  font-size: clamp(19px, 1.6vw, 24px);
+  font-weight: 630;
+  line-height: 1.1;
+  letter-spacing: -.035em;
+  color: var(--ink);
+}
+
+html:has(.overview-panel[open]) { overflow: hidden }
+.overview-panel {
+  position: fixed;
+  inset: 0 0 0 auto;
+  max-width: none;
+  width: min(100%, clamp(490px, 40vw, 620px));
+  height: 100dvh;
+  max-height: none;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-left: 1px solid #ffffff21;
+  color: var(--ink);
+  background: linear-gradient(150deg, #19213bed, #0d111ef7 44%);
+  box-shadow: -24px 0 80px #0005;
+  text-align: left;
+  overscroll-behavior: contain;
+}
+.overview-panel::backdrop { background: #040610a8; backdrop-filter: blur(5px) }
+.overview-content { min-height: 100%; padding: clamp(22px, 3.6vh, 46px) clamp(22px, 3vw, 48px) }
+.overview-top { display: flex; justify-content: space-between; align-items: center; color: var(--accent) }
+.overview-top button { width: 44px; border: 1px solid #ffffff36; border-radius: 50% }
+.overview-top button:hover { background: #ffffff12; color: white }
+.overview-content h2 { margin: 2.5vh 0 6px; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -.055em }
+.overview-content h3 { color: var(--accent); margin: 4vh 0 1.8vh; font-size: 13px }
+.overview-content p {
+  font-size: clamp(15px, 1.18vw, 18px);
+  line-height: 1.45;
+  color: #bac4da;
+  letter-spacing: -.01em;
+  max-width: none;
+  text-wrap: pretty;
+}
+.overview-content ol { margin: 0; padding: 0; list-style: none }
+.overview-content li { display: flex; gap: 18px; position: relative; padding-bottom: clamp(14px, 2.25vh, 28px) }
+.overview-content li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 34px;
+  bottom: 6px;
+  border-left: 1px solid #424e71;
+}
+.overview-content li svg { flex: none; margin-top: 2px; stroke-width: 1.6; color: #97caff }
+.overview-content strong { font-size: clamp(18px, 1.5vw, 23px); letter-spacing: -.025em; font-weight: 650 }
+.overview-content section { margin-top: 1vh; border-top: 1px solid #ffffff26 }
+.overview-content section h3 { margin: 2.7vh 0 10px }
+
+@media (max-width: 959px) {
+  .intro-actions { justify-content: center }
+  .technology-bar li { gap: 8px }
+  .technology-bar span { font-size: 10px; letter-spacing: .06em }
+}
+@media (max-width: 767px) {
+  .intro-actions { flex-direction: column; gap: 8px }
+  .technology-bar { grid-template-columns: repeat(2, 1fr); gap: 20px 0; padding-block: 24px }
+  .technology-bar li { justify-content: flex-start }
+  .technology-bar li:nth-child(odd) { border: 0 }
+  .technology-bar li:nth-child(even) { padding-left: 12px }
+  .technology-bar svg { width: 21px }
+  .technology-bar strong { font-size: 17px }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .intro-copy > *, .technology-bar { animation: reveal .55s cubic-bezier(.2,.76,.35,1) backwards }
+  .intro-copy h1 { animation-delay: .08s }
+  .intro-copy > p { animation-delay: .17s }
+  .intro-actions { animation-delay: .26s }
+  .technology-bar { animation-delay: .34s }
+  .signal { animation: drift 7s ease-in-out infinite }
+  .signal img { animation: illuminate .85s ease-out backwards }
+  .landing:has(.overview-panel[open]) .signal { animation-play-state: paused }
+  .overview-panel[open] { animation: open-overview .28s cubic-bezier(.22,.72,.25,1) }
+}
+@keyframes reveal { from { opacity: 0; transform: translateY(13px) } }
+@keyframes drift { 50% { transform: translateY(-9px) } }
+@keyframes illuminate { from { opacity: 0 } }
+@keyframes open-overview { from { transform: translateX(100%) } }

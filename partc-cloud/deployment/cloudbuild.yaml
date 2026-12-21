@@ -1,0 +1,7 @@
+steps:
+- name: gcr.io/cloud-builders/docker
+  args: ['build','-t','asia-southeast1-docker.pkg.dev/$PROJECT_ID/survey/app:${_TAG}', '.']
+images: ['asia-southeast1-docker.pkg.dev/$PROJECT_ID/survey/app:${_TAG}']
+options:
+  logging: CLOUD_LOGGING_ONLY
+timeout: 900s
