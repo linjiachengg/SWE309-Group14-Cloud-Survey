@@ -1,0 +1,4 @@
+dataset,Good,OK,Poor,invalid_rows,conflict_rows,duplicate_rows
+A,5,3,2,1,0,1
+B,15,11,8,3,0,3
+B-filter-only,16,12,9,3,0,0

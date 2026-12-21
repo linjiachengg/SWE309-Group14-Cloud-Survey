@@ -1,0 +1,13 @@
+row,split,response_id,rating,decision,map_pair,reason
+1,1,r01,Good,keep,"(Good, 1)",First valid ID
+2,1,r02,Poor,keep,"(Poor, 1)",First valid ID
+3,1,r03,Good,keep,"(Good, 1)",First valid ID
+4,1,r04,OK,keep,"(OK, 1)",First valid ID
+5,2,r05,OK,keep,"(OK, 1)",First valid ID
+6,2,r06,Good,keep,"(Good, 1)",First valid ID
+7,2,r07,Poor,keep,"(Poor, 1)",First valid ID
+8,2,r08,Good,keep,"(Good, 1)",First valid ID
+9,3,r09,OK,keep,"(OK, 1)",First valid ID
+10,3,r07,Poor,duplicate,,Already counted at row 7 in split 2
+11,3,r10,Good,keep,"(Good, 1)",First valid ID
+12,3,r11,Gd,invalid_rating,,Gd is outside Good / OK / Poor
