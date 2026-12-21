@@ -1,0 +1,14 @@
+{
+  "filename": "responses_2026-12-21_2c0b0e5a_3.csv",
+  "business_date": "2026-12-21",
+  "snapshot": "2c0b0e5a.20261221.3",
+  "as_of_utc": "2026-12-21T02:59:03.298Z",
+  "counts": {
+    "Good": 1,
+    "OK": 1,
+    "Poor": 1
+  },
+  "total": 3,
+  "bytes": 89,
+  "sha256": "a163cd8e3d271e565cb415ffc86ae486be2d935d6830db9fc9928617f9cf59b8"
+}

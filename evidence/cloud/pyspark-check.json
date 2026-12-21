@@ -1,0 +1,38 @@
+{
+  "dataset": "D",
+  "source": "Scheduled Cloud Storage export for 2026-12-20",
+  "input_sha256": "92b2b69d8f0692a26085196d5342834846ebc704b6854727aa03e6084aeacf3c",
+  "summary_counts": {
+    "Good": 3,
+    "OK": 2,
+    "Poor": 1
+  },
+  "runtime": {
+    "spark": "4.0.5",
+    "master": "local[2]",
+    "java": "21.0.13.1",
+    "java_arch": "aarch64",
+    "driver_python": "3.12.13",
+    "driver_arch": "arm64",
+    "worker_python": "3.12.13",
+    "worker_arch": "arm64",
+    "shuffle_partitions": "4",
+    "adaptive_execution": "true"
+  },
+  "input_rows": 6,
+  "invalid_rows": 0,
+  "valid_rows": 6,
+  "conflict_ids": 0,
+  "conflict_rows": 0,
+  "duplicate_rows": 0,
+  "counted_rows": 6,
+  "counts": {
+    "Good": 3,
+    "OK": 2,
+    "Poor": 1
+  },
+  "partition_rows": [
+    6
+  ],
+  "r07_partitions": []
+}

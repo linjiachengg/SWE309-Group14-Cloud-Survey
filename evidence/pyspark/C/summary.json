@@ -1,0 +1,47 @@
+{
+  "dataset": "C",
+  "run_time_utc": "2026-12-21T03:24:06.798692+00:00",
+  "input_sha256": "a163cd8e3d271e565cb415ffc86ae486be2d935d6830db9fc9928617f9cf59b8",
+  "source": "received file + original manifest (transfer verified separately)",
+  "business_date": "2026-12-21",
+  "snapshot": "2c0b0e5a.20261221.3",
+  "reference": {
+    "Good": 1,
+    "OK": 1,
+    "Poor": 1
+  },
+  "database": {
+    "Good": 1,
+    "OK": 1,
+    "Poor": 1
+  },
+  "runtime": {
+    "spark": "4.0.5",
+    "master": "local[2]",
+    "java": "21.0.13.1",
+    "java_arch": "aarch64",
+    "driver_python": "3.12.13",
+    "driver_arch": "arm64",
+    "worker_python": "3.12.13",
+    "worker_arch": "arm64",
+    "shuffle_partitions": "4",
+    "adaptive_execution": "true"
+  },
+  "errors": [],
+  "input_rows": 3,
+  "invalid_rows": 0,
+  "valid_rows": 3,
+  "conflict_ids": 0,
+  "conflict_rows": 0,
+  "duplicate_rows": 0,
+  "counted_rows": 3,
+  "counts": {
+    "Good": 1,
+    "OK": 1,
+    "Poor": 1
+  },
+  "partition_rows": [
+    3
+  ],
+  "r07_partitions": []
+}

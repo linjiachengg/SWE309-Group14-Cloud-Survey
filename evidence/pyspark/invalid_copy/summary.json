@@ -1,0 +1,46 @@
+{
+  "dataset": "invalid_copy",
+  "run_time_utc": "2026-12-20T02:48:07.681547+00:00",
+  "input_sha256": "2b9407c645afefc82b560dc2c730687474df58febf814dee308fa77532c4ed56",
+  "source": "synthetic fixture",
+  "business_date": null,
+  "snapshot": null,
+  "reference": {
+    "Good": 15,
+    "OK": 11,
+    "Poor": 8
+  },
+  "database": null,
+  "runtime": {
+    "spark": "4.0.5",
+    "master": "local[2]",
+    "java": "21.0.13.1",
+    "java_arch": "aarch64",
+    "driver_python": "3.12.13",
+    "driver_arch": "arm64",
+    "worker_python": "3.12.13",
+    "worker_arch": "arm64",
+    "shuffle_partitions": "4",
+    "adaptive_execution": "true"
+  },
+  "errors": [],
+  "input_rows": 41,
+  "invalid_rows": 4,
+  "valid_rows": 37,
+  "conflict_ids": 0,
+  "conflict_rows": 0,
+  "duplicate_rows": 3,
+  "counted_rows": 34,
+  "counts": {
+    "Good": 15,
+    "OK": 11,
+    "Poor": 8
+  },
+  "partition_rows": [
+    41
+  ],
+  "r07_partitions": [
+    0,
+    0
+  ]
+}

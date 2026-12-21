@@ -1,0 +1,38 @@
+[
+  {
+    "receipt": {
+      "response_id": "R-7E83F85367E6F61B",
+      "rating": "Good"
+    }
+  },
+  {
+    "receipt": {
+      "response_id": "R-DF9654209D02A354",
+      "rating": "OK"
+    }
+  },
+  {
+    "receipt": {
+      "response_id": "R-B06EE47DB2588D42",
+      "rating": "Poor"
+    }
+  },
+  {
+    "receipt": {
+      "response_id": "R-EBBA3EF20255EDF1",
+      "rating": "Good"
+    }
+  },
+  {
+    "receipt": {
+      "response_id": "R-EF3B873E0166609E",
+      "rating": "OK"
+    }
+  },
+  {
+    "receipt": {
+      "response_id": "R-7BE2AE7C6E3D2040",
+      "rating": "Good"
+    }
+  }
+]
