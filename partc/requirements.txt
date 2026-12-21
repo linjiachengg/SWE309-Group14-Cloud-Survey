@@ -1,0 +1,11 @@
+# App
+fastapi==0.168.3
+pydantic==2.14.4
+uvicorn==0.54.0
+
+# Batch
+pyspark==4.0.5
+
+# Test
+pytest==9.2.0
+httpx2==2.18.1
